@@ -1,1 +1,20 @@
-Globally cancer is a leading cause of death. The fatality of cancer increases by many folds because of trauma of breast cancer across the globe. This indicates the need for an early diagnosis of cancer subtypes and stages for reducing the agony of patient. This study presents as a bridge between medical science and machine learning techniques to propose a multi-omics integration framework to predict breast cancer subtypes and stages. We use The Cancer Genome Atlas (TCGA-BRCA) dataset for training our models. The study is conducted on three different omic data - gene expression, DNA methylation and miRNA expression containing 20531 features, 27578 features and 2239 features respectively. Each of the omic data is feed into XGBoost, Random Forest and Naive Bayes classifier and the individual omic based prediction is linked through soft voting ensemble approach to determine the final verdict on subtype (Basal-like, HER2-enriched, Luminal A, Luminal B) and stage. The XGBoost depicts an accuracy of 85\% for subtype prediction and 79\% for stage prediction. Whereas the Random Forest attaining the highest accuracy of 88\% and Naive Bayes achieving only 77\% accuracy. The robustness of the study is evinced by comparing the accuracy on single omic based prediction (74.3 - 78.2% accuracy) with the accuracy on multi-omics data. This work demonstrates the superiority and potential of integrated multi-omics approaches for clinical decision-making in breast cancer treatment.
+# Multi-Omics Breast Cancer Prediction
+
+This project integrates **gene expression**, **DNA methylation**, and **miRNA** data from **TCGA-BRCA** to predict breast cancer subtypes (Basal-like, HER2-enriched, Luminal A, Luminal B) and stages. Individual omics are analyzed with **XGBoost**, **Random Forest**, and **Naive Bayes** classifiers, and predictions are combined using a **soft voting ensemble**.
+
+---
+
+## Data
+
+- **Gene Expression:** 20,531 features  
+- **DNA Methylation:** 27,578 features  
+- **miRNA Expression:** 2,239 features  
+
+---
+
+## Results
+
+- **XGBoost** achieved an accuracy of approximately **85%** for subtype prediction and **79%** for stage prediction.  
+- **Random Forest** attained the highest subtype prediction accuracy of **88%**.  
+- **Naive Bayes** achieved around **77%** accuracy for subtype prediction.  
+- The robustness of the approach is highlighted by comparing single-omic predictions (74–78% accuracy) with the integrated multi-omics ensemble.
